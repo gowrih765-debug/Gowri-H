@@ -1,0 +1,6 @@
+{
+  "name": "Roadside Stall Dashboard",
+  "description": "An all-in-one queue, order tracking, and sales dashboard for roadside street-food stalls, tea shops, and small vendors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
